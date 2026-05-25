@@ -433,15 +433,13 @@ id="birthday-section"
   </div>
 <div className="absolute top-8 left-8">
   <button
-    onClick={() => {
-      document
-        .getElementById("intro-section")
-        ?.scrollIntoView({ behavior: "smooth" });
-    }}
-    className="px-4 py-2 text-sm rounded-full border border-[#7a5c45]/30 text-[#c8ae96] hover:bg-[#1f1712] transition-all duration-500"
-  >
-    home ↺
-  </button>
+  onClick={() => {
+    window.location.reload();
+  }}
+  className="px-4 py-2 text-sm rounded-full border border-[#7a5c45]/30 text-[#c8ae96] hover:bg-[#1f1712] transition-all duration-500"
+>
+  ↺ restart
+</button>
 </div>
 </motion.section>
 
