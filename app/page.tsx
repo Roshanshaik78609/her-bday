@@ -214,7 +214,7 @@ id="birthday-section"
       className="border border-[#7a5c45]/20 rounded-3xl px-8 py-6 bg-[#1a1410]/40 backdrop-blur-md hover:bg-[#211913]/60 hover:border-[#9b7b61]/30 hover:-translate-y-1 transition-all duration-700"
     >
       <p className="text-[#d7c1ab] text-lg">
-        I hope you let yourself be celebrated without feeling like you need to earn it.
+        You deserve to feel cared for too.
       </p>
     </motion.div>
    
@@ -231,7 +231,7 @@ id="birthday-section"
       className="border border-[#7a5c45]/20 rounded-3xl px-8 py-6 bg-[#1a1410]/40 backdrop-blur-md hover:bg-[#211913]/60 hover:border-[#9b7b61]/30 hover:-translate-y-1 transition-all duration-700"
     >
       <p className="text-[#d7c1ab] text-lg">
-        For today, you deserve to feel cared for too.
+        I hope this year feels like a break you didn't have to ask for.
       </p>
     </motion.div>
 
@@ -247,7 +247,7 @@ id="birthday-section"
       className="border border-[#7a5c45]/20 rounded-3xl px-8 py-6 bg-[#1a1410]/40 backdrop-blur-md hover:bg-[#211913]/60 hover:border-[#9b7b61]/30 hover:-translate-y-1 transition-all duration-700"
     >
       <p className="text-[#d7c1ab] text-lg">
-        I hope this year feels kinder to your heart Mahreen.
+        I hope you let yourself be celebrated without feeling like you need to earn it.
       </p>
     </motion.div>
     <div className="flex justify-center mt-8 mb-12">
