@@ -214,7 +214,7 @@ id="birthday-section"
       className="border border-[#7a5c45]/20 rounded-3xl px-8 py-6 bg-[#1a1410]/40 backdrop-blur-md hover:bg-[#211913]/60 hover:border-[#9b7b61]/30 hover:-translate-y-1 transition-all duration-700"
     >
       <p className="text-[#d7c1ab] text-lg">
-        I hope this day feels a little lighter for you.
+        I hope you let yourself be celebrated without feeling like you need to earn it.
       </p>
     </motion.div>
    
@@ -438,7 +438,7 @@ id="birthday-section"
   }}
   className="px-4 py-2 text-sm rounded-full border border-[#7a5c45]/30 text-[#c8ae96] hover:bg-[#1f1712] transition-all duration-500"
 >
-  ↺ restart
+  ↺ Home
 </button>
 </div>
 </motion.section>
